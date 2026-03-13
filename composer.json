@@ -22,6 +22,7 @@
     },
     "extra": {
         "locals": {
+            "karmabunny/interfaces": "../kbinterfaces",
             "karmabunny/kb": "../kbphp",
             "karmabunny/pdb": "../kbpdb",
             "karmabunny/rdb": "../kbrdb",
@@ -40,7 +41,7 @@
         "test": "phpunit --testdox --configuration phpunit.xml.dist"
     },
     "require": {
-        "sproutcms/cms": "^4.3",
+        "sproutcms/cms": "4.4.*",
         "sproutcms/module": "^4.0",
         "vlucas/phpdotenv": "^5"
     },
