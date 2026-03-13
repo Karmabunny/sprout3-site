@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "3c3a097635671d9b667cdd8f668cf46e",
+    "content-hash": "270455f50436eac731bb0bc9c193f07f",
     "packages": [
         {
             "name": "aws/aws-crt-php",
@@ -3133,20 +3133,20 @@
         },
         {
             "name": "sproutcms/module",
-            "version": "v4.0.3",
+            "version": "v4.4.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Karmabunny/sprout-module.git",
-                "reference": "414c0e2a42baa4c11d4f7835d6400e090762b23a"
+                "reference": "fda91619cd57e4564232cef2591b700e61b9ae9f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Karmabunny/sprout-module/zipball/414c0e2a42baa4c11d4f7835d6400e090762b23a",
-                "reference": "414c0e2a42baa4c11d4f7835d6400e090762b23a",
+                "url": "https://api.github.com/repos/Karmabunny/sprout-module/zipball/fda91619cd57e4564232cef2591b700e61b9ae9f",
+                "reference": "fda91619cd57e4564232cef2591b700e61b9ae9f",
                 "shasum": ""
             },
             "require": {
-                "sproutcms/cms": "^4"
+                "sproutcms/cms": "4.4.*"
             },
             "require-dev": {
                 "phpstan/phpstan": "^2.1",
@@ -3160,7 +3160,8 @@
                     "sproutcms/cms": "../sprout3",
                     "karmabunny/pdb": "../kbpdb",
                     "karmabunny/rdb": "../kbrdb",
-                    "karmabunny/router": "../kbrouter"
+                    "karmabunny/router": "../kbrouter",
+                    "karmabunny/interfaces": "../kbinterfaces"
                 }
             },
             "autoload": {
@@ -3182,9 +3183,9 @@
             ],
             "support": {
                 "issues": "https://github.com/Karmabunny/sprout-module/issues",
-                "source": "https://github.com/Karmabunny/sprout-module/tree/v4.0.3"
+                "source": "https://github.com/Karmabunny/sprout-module/tree/v4.4.0"
             },
-            "time": "2025-11-25T03:16:02+00:00"
+            "time": "2026-03-13T06:17:25+00:00"
         },
         {
             "name": "symfony/browser-kit",

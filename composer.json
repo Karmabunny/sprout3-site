@@ -42,7 +42,7 @@
     },
     "require": {
         "sproutcms/cms": "4.4.*",
-        "sproutcms/module": "^4.0",
+        "sproutcms/module": "4.4.*",
         "vlucas/phpdotenv": "^5"
     },
     "require-dev": {
