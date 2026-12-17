@@ -15,8 +15,8 @@ $config['super_users'] = [
 ];
 
 // jQuery version(s) to use
-$config['jquery_front'] = '3.7.1';
-$config['jqueryui_front'] = '1.12.1';
+$config['jquery_front'] = '4.1.0';
+$config['jqueryui_front'] = '1.14.1';
 $config['jquery_admin'] = '2.1.4';
 $config['jqueryui_admin'] = '1.11.4';
 
